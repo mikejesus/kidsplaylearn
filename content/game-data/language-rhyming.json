@@ -1,0 +1,130 @@
+{
+  "rhymingWords": {
+    "easy": [
+      {
+        "id": "rhyme-1",
+        "question": "Which word rhymes with CAT?",
+        "image": "🐱",
+        "options": ["Dog", "Hat", "Car", "Sun"],
+        "correctAnswer": "Hat",
+        "explanation": "CAT and HAT both end with 'at' - they rhyme!"
+      },
+      {
+        "id": "rhyme-2",
+        "question": "Which word rhymes with DOG?",
+        "image": "🐕",
+        "options": ["Cat", "Frog", "Bird", "Fish"],
+        "correctAnswer": "Frog",
+        "explanation": "DOG and FROG both end with 'og' - they rhyme!"
+      },
+      {
+        "id": "rhyme-3",
+        "question": "Which word rhymes with SUN?",
+        "image": "☀️",
+        "options": ["Moon", "Star", "Fun", "Sky"],
+        "correctAnswer": "Fun",
+        "explanation": "SUN and FUN both end with 'un' - they rhyme!"
+      },
+      {
+        "id": "rhyme-4",
+        "question": "Which word rhymes with BED?",
+        "image": "🛏️",
+        "options": ["Chair", "Red", "Blue", "Bed"],
+        "correctAnswer": "Red",
+        "explanation": "BED and RED both end with 'ed' - they rhyme!"
+      },
+      {
+        "id": "rhyme-5",
+        "question": "Which word rhymes with CAKE?",
+        "image": "🎂",
+        "options": ["Pie", "Lake", "Food", "Sweet"],
+        "correctAnswer": "Lake",
+        "explanation": "CAKE and LAKE both end with 'ake' - they rhyme!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "rhyme-6",
+        "question": "Which word rhymes with BRIGHT?",
+        "image": "💡",
+        "options": ["Dark", "Light", "Dim", "Shine"],
+        "correctAnswer": "Light",
+        "explanation": "BRIGHT and LIGHT both end with 'ight' - they rhyme!"
+      },
+      {
+        "id": "rhyme-7",
+        "question": "Which word rhymes with TRAIN?",
+        "image": "🚂",
+        "options": ["Car", "Bus", "Rain", "Track"],
+        "correctAnswer": "Rain",
+        "explanation": "TRAIN and RAIN both end with 'ain' - they rhyme!"
+      },
+      {
+        "id": "rhyme-8",
+        "question": "Which word rhymes with BOOK?",
+        "image": "📚",
+        "options": ["Read", "Page", "Cook", "Story"],
+        "correctAnswer": "Cook",
+        "explanation": "BOOK and COOK both end with 'ook' - they rhyme!"
+      },
+      {
+        "id": "rhyme-9",
+        "question": "Which word rhymes with SWEET?",
+        "image": "🍭",
+        "options": ["Sour", "Feet", "Sugar", "Candy"],
+        "correctAnswer": "Feet",
+        "explanation": "SWEET and FEET both end with 'eet' - they rhyme!"
+      },
+      {
+        "id": "rhyme-10",
+        "question": "Which word rhymes with CROWN?",
+        "image": "👑",
+        "options": ["King", "Queen", "Town", "Royal"],
+        "correctAnswer": "Town",
+        "explanation": "CROWN and TOWN both end with 'own' - they rhyme!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "rhyme-11",
+        "question": "Which word rhymes with THUNDER?",
+        "image": "⚡",
+        "options": ["Lightning", "Under", "Storm", "Loud"],
+        "correctAnswer": "Under",
+        "explanation": "THUNDER and UNDER both end with 'under' - they rhyme!"
+      },
+      {
+        "id": "rhyme-12",
+        "question": "Which word rhymes with TREASURE?",
+        "image": "💎",
+        "options": ["Gold", "Measure", "Rich", "Jewel"],
+        "correctAnswer": "Measure",
+        "explanation": "TREASURE and MEASURE both end with 'easure' - they rhyme!"
+      },
+      {
+        "id": "rhyme-13",
+        "question": "Which word rhymes with MOUNTAIN?",
+        "image": "⛰️",
+        "options": ["Hill", "Peak", "Fountain", "Climb"],
+        "correctAnswer": "Fountain",
+        "explanation": "MOUNTAIN and FOUNTAIN both end with 'ountain' - they rhyme!"
+      },
+      {
+        "id": "rhyme-14",
+        "question": "Which word rhymes with BROTHER?",
+        "image": "👦",
+        "options": ["Sister", "Mother", "Family", "Friend"],
+        "correctAnswer": "Mother",
+        "explanation": "BROTHER and MOTHER both end with 'other' - they rhyme!"
+      },
+      {
+        "id": "rhyme-15",
+        "question": "Which word rhymes with GARDEN?",
+        "image": "🌻",
+        "options": ["Flower", "Plant", "Pardon", "Green"],
+        "correctAnswer": "Pardon",
+        "explanation": "GARDEN and PARDON both end with 'arden' - they rhyme!"
+      }
+    ]
+  }
+}

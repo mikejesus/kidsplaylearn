@@ -1,0 +1,136 @@
+{
+  "bodyPartsMatch": {
+    "easy": {
+      "pairs": [
+        {
+          "id": "eye",
+          "word": "Eye",
+          "image": "👁️"
+        },
+        {
+          "id": "ear",
+          "word": "Ear",
+          "image": "👂"
+        },
+        {
+          "id": "nose",
+          "word": "Nose",
+          "image": "👃"
+        },
+        {
+          "id": "mouth",
+          "word": "Mouth",
+          "image": "👄"
+        },
+        {
+          "id": "hand",
+          "word": "Hand",
+          "image": "✋"
+        },
+        {
+          "id": "foot",
+          "word": "Foot",
+          "image": "🦶"
+        }
+      ]
+    },
+    "medium": {
+      "pairs": [
+        {
+          "id": "brain",
+          "word": "Brain",
+          "image": "🧠"
+        },
+        {
+          "id": "heart",
+          "word": "Heart",
+          "image": "❤️"
+        },
+        {
+          "id": "lungs",
+          "word": "Lungs",
+          "image": "🫁"
+        },
+        {
+          "id": "stomach",
+          "word": "Stomach",
+          "image": "🫃"
+        },
+        {
+          "id": "bones",
+          "word": "Bones",
+          "image": "🦴"
+        },
+        {
+          "id": "muscles",
+          "word": "Muscles",
+          "image": "💪"
+        },
+        {
+          "id": "tooth",
+          "word": "Tooth",
+          "image": "🦷"
+        },
+        {
+          "id": "leg",
+          "word": "Leg",
+          "image": "🦵"
+        }
+      ]
+    },
+    "hard": {
+      "pairs": [
+        {
+          "id": "skeleton",
+          "word": "Skeleton",
+          "image": "💀"
+        },
+        {
+          "id": "spine",
+          "word": "Spine",
+          "image": "🦴"
+        },
+        {
+          "id": "skull",
+          "word": "Skull",
+          "image": "💀"
+        },
+        {
+          "id": "ribs",
+          "word": "Ribs",
+          "image": "🫁"
+        },
+        {
+          "id": "liver",
+          "word": "Liver",
+          "image": "🫀"
+        },
+        {
+          "id": "kidneys",
+          "word": "Kidneys",
+          "image": "🫘"
+        },
+        {
+          "id": "skin",
+          "word": "Skin",
+          "image": "🤚"
+        },
+        {
+          "id": "nerves",
+          "word": "Nerves",
+          "image": "🧠"
+        },
+        {
+          "id": "blood",
+          "word": "Blood",
+          "image": "🩸"
+        },
+        {
+          "id": "joints",
+          "word": "Joints",
+          "image": "🦴"
+        }
+      ]
+    }
+  }
+}

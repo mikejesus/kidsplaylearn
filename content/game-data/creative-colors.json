@@ -1,0 +1,130 @@
+{
+  "colorMixing": {
+    "easy": [
+      {
+        "id": "color-1",
+        "question": "What color do you get when you mix RED and YELLOW?",
+        "image": "🔴+🟡",
+        "options": ["Purple", "Orange", "Green", "Brown"],
+        "correctAnswer": "Orange",
+        "explanation": "Red + Yellow = Orange! Like a beautiful sunset!"
+      },
+      {
+        "id": "color-2",
+        "question": "What color do you get when you mix BLUE and YELLOW?",
+        "image": "🔵+🟡",
+        "options": ["Purple", "Orange", "Green", "Brown"],
+        "correctAnswer": "Green",
+        "explanation": "Blue + Yellow = Green! Like grass and leaves!"
+      },
+      {
+        "id": "color-3",
+        "question": "What color do you get when you mix RED and BLUE?",
+        "image": "🔴+🔵",
+        "options": ["Purple", "Orange", "Green", "Brown"],
+        "correctAnswer": "Purple",
+        "explanation": "Red + Blue = Purple! Like grapes and violets!"
+      },
+      {
+        "id": "color-4",
+        "question": "Which are the PRIMARY colors?",
+        "image": "🎨",
+        "options": ["Red, Yellow, Blue", "Red, Green, Blue", "Orange, Purple, Green", "Pink, Purple, Blue"],
+        "correctAnswer": "Red, Yellow, Blue",
+        "explanation": "Red, Yellow, and Blue are the primary colors we mix to make all other colors!"
+      },
+      {
+        "id": "color-5",
+        "question": "What color is the sun?",
+        "image": "☀️",
+        "options": ["Orange", "Yellow", "Red", "White"],
+        "correctAnswer": "Yellow",
+        "explanation": "The sun is bright yellow!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "color-6",
+        "question": "What color do you get when you mix RED and WHITE?",
+        "image": "🔴+⚪",
+        "options": ["Pink", "Orange", "Purple", "Brown"],
+        "correctAnswer": "Pink",
+        "explanation": "Red + White = Pink! A lighter, softer color!"
+      },
+      {
+        "id": "color-7",
+        "question": "What happens when you add BLACK to a color?",
+        "image": "🎨+⚫",
+        "options": ["It gets darker", "It gets lighter", "It gets brighter", "Nothing changes"],
+        "correctAnswer": "It gets darker",
+        "explanation": "Adding black makes colors darker - we call these shades!"
+      },
+      {
+        "id": "color-8",
+        "question": "What happens when you add WHITE to a color?",
+        "image": "🎨+⚪",
+        "options": ["It gets darker", "It gets lighter", "It disappears", "Nothing changes"],
+        "correctAnswer": "It gets lighter",
+        "explanation": "Adding white makes colors lighter - we call these tints!"
+      },
+      {
+        "id": "color-9",
+        "question": "What are WARM colors?",
+        "image": "🔥",
+        "options": ["Red, Orange, Yellow", "Blue, Green, Purple", "Black, White, Gray", "Pink, Purple, Blue"],
+        "correctAnswer": "Red, Orange, Yellow",
+        "explanation": "Warm colors like red, orange, and yellow remind us of fire and sunshine!"
+      },
+      {
+        "id": "color-10",
+        "question": "What are COOL colors?",
+        "image": "❄️",
+        "options": ["Red, Orange, Yellow", "Blue, Green, Purple", "Black, White, Gray", "Red, Pink, Purple"],
+        "correctAnswer": "Blue, Green, Purple",
+        "explanation": "Cool colors like blue, green, and purple remind us of water and ice!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "color-11",
+        "question": "What color do you get when you mix GREEN and RED?",
+        "image": "🟢+🔴",
+        "options": ["Yellow", "Orange", "Brown", "Purple"],
+        "correctAnswer": "Brown",
+        "explanation": "Green + Red = Brown! A natural earth color!"
+      },
+      {
+        "id": "color-12",
+        "question": "What are COMPLEMENTARY colors on the color wheel?",
+        "image": "🎡",
+        "options": ["Colors opposite each other", "Colors next to each other", "Same colors", "All primary colors"],
+        "correctAnswer": "Colors opposite each other",
+        "explanation": "Complementary colors are opposite on the color wheel, like red and green!"
+      },
+      {
+        "id": "color-13",
+        "question": "What is a SECONDARY color?",
+        "image": "🎨",
+        "options": ["Made by mixing two primaries", "A primary color", "Black or white", "A shade"],
+        "correctAnswer": "Made by mixing two primaries",
+        "explanation": "Secondary colors (orange, green, purple) are made by mixing two primary colors!"
+      },
+      {
+        "id": "color-14",
+        "question": "What color has the longest wavelength in visible light?",
+        "image": "🌈",
+        "options": ["Red", "Blue", "Green", "Yellow"],
+        "correctAnswer": "Red",
+        "explanation": "Red has the longest wavelength in the visible spectrum!"
+      },
+      {
+        "id": "color-15",
+        "question": "What does MONOCHROMATIC mean in art?",
+        "image": "🖼️",
+        "options": ["Using one color in different shades", "Using all colors", "Using no color", "Using only black and white"],
+        "correctAnswer": "Using one color in different shades",
+        "explanation": "Monochromatic means using variations of a single color!"
+      }
+    ]
+  }
+}

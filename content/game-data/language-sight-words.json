@@ -1,0 +1,40 @@
+{
+  "sightWordMemory": {
+    "easy": [
+      { "content": "the", "image": "📖" },
+      { "content": "and", "image": "➕" },
+      { "content": "is", "image": "✅" },
+      { "content": "it", "image": "👆" },
+      { "content": "in", "image": "📦" },
+      { "content": "to", "image": "➡️" },
+      { "content": "he", "image": "👦" },
+      { "content": "she", "image": "👧" }
+    ],
+    "medium": [
+      { "content": "was", "image": "⏮️" },
+      { "content": "are", "image": "👥" },
+      { "content": "they", "image": "👨‍👩‍👦" },
+      { "content": "have", "image": "✋" },
+      { "content": "from", "image": "⬅️" },
+      { "content": "with", "image": "🤝" },
+      { "content": "what", "image": "❓" },
+      { "content": "when", "image": "⏰" },
+      { "content": "where", "image": "📍" },
+      { "content": "there", "image": "👉" }
+    ],
+    "hard": [
+      { "content": "because", "image": "💭" },
+      { "content": "could", "image": "💪" },
+      { "content": "would", "image": "🤔" },
+      { "content": "should", "image": "☝️" },
+      { "content": "through", "image": "🚪" },
+      { "content": "about", "image": "💬" },
+      { "content": "before", "image": "⏪" },
+      { "content": "after", "image": "⏩" },
+      { "content": "between", "image": "↔️" },
+      { "content": "under", "image": "⬇️" },
+      { "content": "over", "image": "⬆️" },
+      { "content": "around", "image": "🔄" }
+    ]
+  }
+}

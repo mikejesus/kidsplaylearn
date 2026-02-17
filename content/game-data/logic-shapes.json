@@ -1,0 +1,130 @@
+{
+  "shapeSorting": {
+    "easy": [
+      {
+        "id": "sort-1",
+        "question": "Which one is a CIRCLE?",
+        "image": "⭕",
+        "options": ["⬜ Square", "⭕ Circle", "△ Triangle", "⬟ Pentagon"],
+        "correctAnswer": "⭕ Circle",
+        "explanation": "A circle is round with no corners!"
+      },
+      {
+        "id": "sort-2",
+        "question": "Which shape has 4 equal sides?",
+        "image": "⬜",
+        "options": ["⭕ Circle", "△ Triangle", "⬜ Square", "⬟ Pentagon"],
+        "correctAnswer": "⬜ Square",
+        "explanation": "A square has 4 equal sides and 4 corners!"
+      },
+      {
+        "id": "sort-3",
+        "question": "Which shape has 3 sides?",
+        "image": "△",
+        "options": ["⭕ Circle", "△ Triangle", "⬜ Square", "⬟ Pentagon"],
+        "correctAnswer": "△ Triangle",
+        "explanation": "A triangle has 3 sides and 3 corners!"
+      },
+      {
+        "id": "sort-4",
+        "question": "Which shape has NO corners?",
+        "image": "⭕",
+        "options": ["⬜ Square", "⭕ Circle", "△ Triangle", "▭ Rectangle"],
+        "correctAnswer": "⭕ Circle",
+        "explanation": "A circle is perfectly round with no corners!"
+      },
+      {
+        "id": "sort-5",
+        "question": "Which shape is like a door?",
+        "image": "▭",
+        "options": ["⭕ Circle", "△ Triangle", "⬜ Square", "▭ Rectangle"],
+        "correctAnswer": "▭ Rectangle",
+        "explanation": "Most doors are rectangles - taller than they are wide!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "sort-6",
+        "question": "Which shape has 5 sides?",
+        "image": "⬟",
+        "options": ["⬜ Square", "⬟ Pentagon", "⬡ Hexagon", "⬢ Heptagon"],
+        "correctAnswer": "⬟ Pentagon",
+        "explanation": "A pentagon has 5 sides!"
+      },
+      {
+        "id": "sort-7",
+        "question": "Which shape has 6 sides?",
+        "image": "⬡",
+        "options": ["⬟ Pentagon", "⬡ Hexagon", "⭔ Octagon", "△ Triangle"],
+        "correctAnswer": "⬡ Hexagon",
+        "explanation": "A hexagon has 6 sides, like a honeycomb!"
+      },
+      {
+        "id": "sort-8",
+        "question": "Which shape has 8 sides?",
+        "image": "⭔",
+        "options": ["⬡ Hexagon", "⬟ Pentagon", "⭔ Octagon", "⬢ Heptagon"],
+        "correctAnswer": "⭔ Octagon",
+        "explanation": "An octagon has 8 sides, like a stop sign!"
+      },
+      {
+        "id": "sort-9",
+        "question": "Which is a 3D shape?",
+        "image": "📦",
+        "options": ["⬜ Square", "△ Triangle", "📦 Cube", "⭕ Circle"],
+        "correctAnswer": "📦 Cube",
+        "explanation": "A cube is 3D - it has length, width, and height!"
+      },
+      {
+        "id": "sort-10",
+        "question": "Which shape is like a ball?",
+        "image": "⚽",
+        "options": ["📦 Cube", "⚽ Sphere", "🔺 Pyramid", "🔶 Cone"],
+        "correctAnswer": "⚽ Sphere",
+        "explanation": "A sphere is round like a ball in all directions!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "sort-11",
+        "question": "Which shape has equal sides AND equal angles?",
+        "image": "⬡",
+        "options": ["Irregular polygon", "Regular polygon", "Scalene triangle", "Trapezoid"],
+        "correctAnswer": "Regular polygon",
+        "explanation": "A regular polygon has all equal sides and equal angles!"
+      },
+      {
+        "id": "sort-12",
+        "question": "What is a 4-sided polygon called?",
+        "image": "▭",
+        "options": ["Triangle", "Pentagon", "Quadrilateral", "Hexagon"],
+        "correctAnswer": "Quadrilateral",
+        "explanation": "Any 4-sided shape is called a quadrilateral!"
+      },
+      {
+        "id": "sort-13",
+        "question": "Which has one pair of parallel sides?",
+        "image": "⏢",
+        "options": ["Square", "Trapezoid", "Pentagon", "Circle"],
+        "correctAnswer": "Trapezoid",
+        "explanation": "A trapezoid has exactly one pair of parallel sides!"
+      },
+      {
+        "id": "sort-14",
+        "question": "What is a parallelogram with all right angles?",
+        "image": "▭",
+        "options": ["Rhombus", "Trapezoid", "Rectangle", "Pentagon"],
+        "correctAnswer": "Rectangle",
+        "explanation": "A rectangle is a parallelogram with 4 right angles!"
+      },
+      {
+        "id": "sort-15",
+        "question": "Which 3D shape has circular bases?",
+        "image": "🪣",
+        "options": ["Cube", "Pyramid", "Cylinder", "Cone"],
+        "correctAnswer": "Cylinder",
+        "explanation": "A cylinder has two circular bases, like a can!"
+      }
+    ]
+  }
+}

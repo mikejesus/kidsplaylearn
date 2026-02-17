@@ -1,0 +1,130 @@
+{
+  "rocketSubtraction": {
+    "easy": [
+      {
+        "id": "sub_1",
+        "question": "🚀 5 rockets - 🚀 2 rockets = ?",
+        "correctAnswer": "3",
+        "options": ["2", "3", "4", "5"],
+        "hint": "Start with 5 and take away 2!",
+        "explanation": "5 - 2 = 3. When we take 2 rockets away from 5, we have 3 left!"
+      },
+      {
+        "id": "sub_2",
+        "question": "⭐ 4 stars - ⭐ 1 star = ?",
+        "correctAnswer": "3",
+        "options": ["2", "3", "4", "5"],
+        "hint": "Take away 1 from 4!",
+        "explanation": "4 - 1 = 3. Four minus one equals three!"
+      },
+      {
+        "id": "sub_3",
+        "question": "🌙 6 moons - 🌙 3 moons = ?",
+        "correctAnswer": "3",
+        "options": ["2", "3", "4", "5"],
+        "hint": "Start at 6 and count back 3!",
+        "explanation": "6 - 3 = 3. Six take away three is three!"
+      },
+      {
+        "id": "sub_4",
+        "question": "🛸 7 UFOs - 🛸 4 UFOs = ?",
+        "correctAnswer": "3",
+        "options": ["2", "3", "4", "5"],
+        "hint": "What's left when you take 4 from 7?",
+        "explanation": "7 - 4 = 3. Seven minus four equals three!"
+      },
+      {
+        "id": "sub_5",
+        "question": "🪐 8 planets - 🪐 5 planets = ?",
+        "correctAnswer": "3",
+        "options": ["2", "3", "4", "5"],
+        "hint": "Count back 5 from 8!",
+        "explanation": "8 - 5 = 3. Eight take away five leaves three!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "sub_6",
+        "question": "🚀 12 rockets - 🚀 5 rockets = ?",
+        "correctAnswer": "7",
+        "options": ["6", "7", "8", "9"],
+        "hint": "12 - 5 is the same as 12 - 2 - 3",
+        "explanation": "12 - 5 = 7. We can think: 12 - 2 = 10, then 10 - 3 = 7!"
+      },
+      {
+        "id": "sub_7",
+        "question": "⭐ 15 stars - ⭐ 8 stars = ?",
+        "correctAnswer": "7",
+        "options": ["6", "7", "8", "9"],
+        "hint": "Think: 15 - 5 = 10, then 10 - 3 = ?",
+        "explanation": "15 - 8 = 7. Break it down: 15 - 5 = 10, then 10 - 3 = 7!"
+      },
+      {
+        "id": "sub_8",
+        "question": "🌙 14 moons - 🌙 6 moons = ?",
+        "correctAnswer": "8",
+        "options": ["7", "8", "9", "10"],
+        "hint": "14 - 4 = 10, then take away 2 more",
+        "explanation": "14 - 6 = 8. We can split it: 14 - 4 = 10, then 10 - 2 = 8!"
+      },
+      {
+        "id": "sub_9",
+        "question": "🛸 17 UFOs - 🛸 9 UFOs = ?",
+        "correctAnswer": "8",
+        "options": ["7", "8", "9", "10"],
+        "hint": "17 - 7 = 10, then subtract 2 more",
+        "explanation": "17 - 9 = 8. Think: 17 - 7 = 10, then 10 - 2 = 8!"
+      },
+      {
+        "id": "sub_10",
+        "question": "🪐 13 planets - 🪐 7 planets = ?",
+        "correctAnswer": "6",
+        "options": ["5", "6", "7", "8"],
+        "hint": "13 - 3 = 10, then subtract 4 more",
+        "explanation": "13 - 7 = 6. Break it down: 13 - 3 = 10, then 10 - 4 = 6!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "sub_11",
+        "question": "🚀 45 rockets - 🚀 17 rockets = ?",
+        "correctAnswer": "28",
+        "options": ["26", "27", "28", "29"],
+        "hint": "Subtract the tens first: 40 - 10 = 30",
+        "explanation": "45 - 17 = 28. Break it down: (40 - 10) + (5 - 7) = 30 - 2 = 28!"
+      },
+      {
+        "id": "sub_12",
+        "question": "⭐ 52 stars - ⭐ 26 stars = ?",
+        "correctAnswer": "26",
+        "options": ["24", "25", "26", "27"],
+        "hint": "52 - 26 is the same as 52 - 20 - 6",
+        "explanation": "52 - 26 = 26. Think: 52 - 20 = 32, then 32 - 6 = 26!"
+      },
+      {
+        "id": "sub_13",
+        "question": "🌙 63 moons - 🌙 38 moons = ?",
+        "correctAnswer": "25",
+        "options": ["23", "24", "25", "26"],
+        "hint": "63 - 40 = 23, then add back 2",
+        "explanation": "63 - 38 = 25. We can think: 63 - 40 = 23, then 23 + 2 = 25!"
+      },
+      {
+        "id": "sub_14",
+        "question": "🛸 71 UFOs - 🛸 45 UFOs = ?",
+        "correctAnswer": "26",
+        "options": ["24", "25", "26", "27"],
+        "hint": "Round 45 to 50, then adjust",
+        "explanation": "71 - 45 = 26. Think: 71 - 50 = 21, then 21 + 5 = 26!"
+      },
+      {
+        "id": "sub_15",
+        "question": "🪐 84 planets - 🪐 57 planets = ?",
+        "correctAnswer": "27",
+        "options": ["25", "26", "27", "28"],
+        "hint": "84 - 60 = 24, then add back 3",
+        "explanation": "84 - 57 = 27. Break it down: 84 - 60 = 24, then 24 + 3 = 27!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "letterSounds": {
+    "easy": [
+      {
+        "id": "letter-1",
+        "question": "Which letter makes the 'ah' sound like in Apple?",
+        "image": "🍎",
+        "options": ["A", "B", "C", "D"],
+        "correctAnswer": "A",
+        "explanation": "The letter A says 'ah' like in Apple!"
+      },
+      {
+        "id": "letter-2",
+        "question": "Which letter makes the 'buh' sound like in Ball?",
+        "image": "⚽",
+        "options": ["A", "B", "C", "D"],
+        "correctAnswer": "B",
+        "explanation": "The letter B says 'buh' like in Ball!"
+      },
+      {
+        "id": "letter-3",
+        "question": "Which letter makes the 'kuh' sound like in Cat?",
+        "image": "🐱",
+        "options": ["A", "B", "C", "D"],
+        "correctAnswer": "C",
+        "explanation": "The letter C says 'kuh' like in Cat!"
+      },
+      {
+        "id": "letter-4",
+        "question": "Which letter makes the 'duh' sound like in Dog?",
+        "image": "🐕",
+        "options": ["B", "C", "D", "E"],
+        "correctAnswer": "D",
+        "explanation": "The letter D says 'duh' like in Dog!"
+      },
+      {
+        "id": "letter-5",
+        "question": "Which letter makes the 'eh' sound like in Egg?",
+        "image": "🥚",
+        "options": ["C", "D", "E", "F"],
+        "correctAnswer": "E",
+        "explanation": "The letter E says 'eh' like in Egg!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "letter-6",
+        "question": "Which letter makes the 'mmm' sound like in Moon?",
+        "image": "🌙",
+        "options": ["L", "M", "N", "O"],
+        "correctAnswer": "M",
+        "explanation": "The letter M says 'mmm' like in Moon!"
+      },
+      {
+        "id": "letter-7",
+        "question": "Which letter makes the 'sss' sound like in Snake?",
+        "image": "🐍",
+        "options": ["R", "S", "T", "U"],
+        "correctAnswer": "S",
+        "explanation": "The letter S says 'sss' like in Snake!"
+      },
+      {
+        "id": "letter-8",
+        "question": "Which letter makes the 'tuh' sound like in Tree?",
+        "image": "🌳",
+        "options": ["R", "S", "T", "U"],
+        "correctAnswer": "T",
+        "explanation": "The letter T says 'tuh' like in Tree!"
+      },
+      {
+        "id": "letter-9",
+        "question": "Which letter makes the 'rrr' sound like in Rainbow?",
+        "image": "🌈",
+        "options": ["P", "Q", "R", "S"],
+        "correctAnswer": "R",
+        "explanation": "The letter R says 'rrr' like in Rainbow!"
+      },
+      {
+        "id": "letter-10",
+        "question": "Which letter makes the 'nnn' sound like in Nose?",
+        "image": "👃",
+        "options": ["M", "N", "O", "P"],
+        "correctAnswer": "N",
+        "explanation": "The letter N says 'nnn' like in Nose!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "letter-11",
+        "question": "What sound does 'CH' make together?",
+        "image": "🪑",
+        "options": ["kuh", "shh", "chh", "thh"],
+        "correctAnswer": "chh",
+        "explanation": "CH makes the 'chh' sound like in Chair!"
+      },
+      {
+        "id": "letter-12",
+        "question": "What sound does 'SH' make together?",
+        "image": "👞",
+        "options": ["sss", "shh", "chh", "thh"],
+        "correctAnswer": "shh",
+        "explanation": "SH makes the 'shh' sound like in Shoe!"
+      },
+      {
+        "id": "letter-13",
+        "question": "What sound does 'TH' make in 'This'?",
+        "image": "👉",
+        "options": ["tuh", "sss", "thh", "fff"],
+        "correctAnswer": "thh",
+        "explanation": "TH makes the 'thh' sound like in This!"
+      },
+      {
+        "id": "letter-14",
+        "question": "What sound does 'PH' make in 'Phone'?",
+        "image": "📱",
+        "options": ["puh", "fff", "vvv", "thh"],
+        "correctAnswer": "fff",
+        "explanation": "PH makes the 'fff' sound like F in Phone!"
+      },
+      {
+        "id": "letter-15",
+        "question": "What sound does 'WH' make in 'Whale'?",
+        "image": "🐋",
+        "options": ["wuh", "hhh", "www", "vvv"],
+        "correctAnswer": "wuh",
+        "explanation": "WH makes the 'wuh' sound like in Whale!"
+      }
+    ]
+  }
+}

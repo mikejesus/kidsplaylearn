@@ -1,0 +1,130 @@
+{
+  "shapeArtist": {
+    "easy": [
+      {
+        "id": "shape-1",
+        "question": "How many sides does a TRIANGLE have?",
+        "image": "△",
+        "options": ["2", "3", "4", "5"],
+        "correctAnswer": "3",
+        "explanation": "A triangle has 3 sides and 3 corners!"
+      },
+      {
+        "id": "shape-2",
+        "question": "How many sides does a SQUARE have?",
+        "image": "□",
+        "options": ["2", "3", "4", "5"],
+        "correctAnswer": "4",
+        "explanation": "A square has 4 equal sides and 4 corners!"
+      },
+      {
+        "id": "shape-3",
+        "question": "What shape is a ball?",
+        "image": "⚽",
+        "options": ["Square", "Triangle", "Circle", "Rectangle"],
+        "correctAnswer": "Circle",
+        "explanation": "A ball is round like a circle (or sphere in 3D)!"
+      },
+      {
+        "id": "shape-4",
+        "question": "What shape is a book?",
+        "image": "📕",
+        "options": ["Square", "Triangle", "Circle", "Rectangle"],
+        "correctAnswer": "Rectangle",
+        "explanation": "Most books are rectangular with 4 sides!"
+      },
+      {
+        "id": "shape-5",
+        "question": "What shape is a pizza slice?",
+        "image": "🍕",
+        "options": ["Square", "Triangle", "Circle", "Rectangle"],
+        "correctAnswer": "Triangle",
+        "explanation": "A pizza slice is shaped like a triangle!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "shape-6",
+        "question": "How many sides does a PENTAGON have?",
+        "image": "⬟",
+        "options": ["4", "5", "6", "7"],
+        "correctAnswer": "5",
+        "explanation": "A pentagon has 5 sides! 'Penta' means five!"
+      },
+      {
+        "id": "shape-7",
+        "question": "How many sides does a HEXAGON have?",
+        "image": "⬡",
+        "options": ["4", "5", "6", "7"],
+        "correctAnswer": "6",
+        "explanation": "A hexagon has 6 sides! Like a honeycomb cell!"
+      },
+      {
+        "id": "shape-8",
+        "question": "What shape has 8 sides?",
+        "image": "🛑",
+        "options": ["Pentagon", "Hexagon", "Octagon", "Decagon"],
+        "correctAnswer": "Octagon",
+        "explanation": "An octagon has 8 sides! Like a stop sign!"
+      },
+      {
+        "id": "shape-9",
+        "question": "What is a 3D square called?",
+        "image": "📦",
+        "options": ["Sphere", "Cube", "Pyramid", "Cone"],
+        "correctAnswer": "Cube",
+        "explanation": "A cube is a 3D shape with 6 square faces!"
+      },
+      {
+        "id": "shape-10",
+        "question": "What shape is an ice cream cone?",
+        "image": "🍦",
+        "options": ["Sphere", "Cube", "Cone", "Cylinder"],
+        "correctAnswer": "Cone",
+        "explanation": "An ice cream cone is shaped like a cone!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "shape-11",
+        "question": "What is the sum of angles in a triangle?",
+        "image": "△",
+        "options": ["90 degrees", "180 degrees", "270 degrees", "360 degrees"],
+        "correctAnswer": "180 degrees",
+        "explanation": "The three angles in any triangle always add up to 180 degrees!"
+      },
+      {
+        "id": "shape-12",
+        "question": "What is a shape with equal sides and angles called?",
+        "image": "⬡",
+        "options": ["Irregular", "Regular", "Symmetric", "Parallel"],
+        "correctAnswer": "Regular",
+        "explanation": "A regular shape has all equal sides and equal angles!"
+      },
+      {
+        "id": "shape-13",
+        "question": "What is a 4-sided shape called?",
+        "image": "▭",
+        "options": ["Triangle", "Pentagon", "Quadrilateral", "Hexagon"],
+        "correctAnswer": "Quadrilateral",
+        "explanation": "Any 4-sided shape is called a quadrilateral!"
+      },
+      {
+        "id": "shape-14",
+        "question": "What is the distance around a circle called?",
+        "image": "⭕",
+        "options": ["Diameter", "Radius", "Circumference", "Perimeter"],
+        "correctAnswer": "Circumference",
+        "explanation": "The distance around a circle is called the circumference!"
+      },
+      {
+        "id": "shape-15",
+        "question": "What is the line from the center to the edge of a circle called?",
+        "image": "⭕",
+        "options": ["Diameter", "Radius", "Circumference", "Chord"],
+        "correctAnswer": "Radius",
+        "explanation": "The radius is the line from the center to the edge of a circle!"
+      }
+    ]
+  }
+}

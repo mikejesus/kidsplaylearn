@@ -1,0 +1,130 @@
+{
+  "weatherWatcher": {
+    "easy": [
+      {
+        "id": "weather-1",
+        "question": "What do you see when it's raining?",
+        "image": "☔",
+        "options": ["Sun", "Raindrops", "Snow", "Wind"],
+        "correctAnswer": "Raindrops",
+        "explanation": "When it rains, we see water drops falling from clouds!"
+      },
+      {
+        "id": "weather-2",
+        "question": "What gives us light and warmth during the day?",
+        "image": "☀️",
+        "options": ["Moon", "Stars", "Sun", "Clouds"],
+        "correctAnswer": "Sun",
+        "explanation": "The Sun shines during the day and keeps us warm!"
+      },
+      {
+        "id": "weather-3",
+        "question": "What do we see in the sky when it's cold and white falls?",
+        "image": "❄️",
+        "options": ["Rain", "Snow", "Hail", "Fog"],
+        "correctAnswer": "Snow",
+        "explanation": "Snow is frozen water that falls when it's very cold!"
+      },
+      {
+        "id": "weather-4",
+        "question": "What appears in the sky after it rains?",
+        "image": "🌈",
+        "options": ["Rainbow", "Lightning", "Tornado", "Fog"],
+        "correctAnswer": "Rainbow",
+        "explanation": "Rainbows appear when sunlight shines through rain drops!"
+      },
+      {
+        "id": "weather-5",
+        "question": "What do we hear during a thunderstorm?",
+        "image": "⚡",
+        "options": ["Birds", "Thunder", "Music", "Bells"],
+        "correctAnswer": "Thunder",
+        "explanation": "Thunder is the loud sound that comes with lightning!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "weather-6",
+        "question": "Which season is usually the hottest?",
+        "image": "🌞",
+        "options": ["Winter", "Spring", "Summer", "Fall"],
+        "correctAnswer": "Summer",
+        "explanation": "Summer is the hottest season with long, sunny days!"
+      },
+      {
+        "id": "weather-7",
+        "question": "What season do leaves change color and fall?",
+        "image": "🍂",
+        "options": ["Spring", "Summer", "Fall", "Winter"],
+        "correctAnswer": "Fall",
+        "explanation": "In Fall (Autumn), leaves turn beautiful colors and drop!"
+      },
+      {
+        "id": "weather-8",
+        "question": "What season do flowers start to bloom?",
+        "image": "🌸",
+        "options": ["Winter", "Spring", "Summer", "Fall"],
+        "correctAnswer": "Spring",
+        "explanation": "Spring is when plants wake up and flowers bloom!"
+      },
+      {
+        "id": "weather-9",
+        "question": "What weather tool tells us the temperature?",
+        "image": "🌡️",
+        "options": ["Compass", "Thermometer", "Ruler", "Scale"],
+        "correctAnswer": "Thermometer",
+        "explanation": "A thermometer measures how hot or cold it is!"
+      },
+      {
+        "id": "weather-10",
+        "question": "What are big white or gray things floating in the sky?",
+        "image": "☁️",
+        "options": ["Birds", "Clouds", "Kites", "Airplanes"],
+        "correctAnswer": "Clouds",
+        "explanation": "Clouds are made of tiny water droplets floating in the sky!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "weather-11",
+        "question": "What is the water cycle stage when water turns into vapor?",
+        "image": "💧",
+        "options": ["Condensation", "Precipitation", "Evaporation", "Collection"],
+        "correctAnswer": "Evaporation",
+        "explanation": "Evaporation is when water heats up and turns into water vapor!"
+      },
+      {
+        "id": "weather-12",
+        "question": "What type of cloud is thin, wispy, and high in the sky?",
+        "image": "☁️",
+        "options": ["Cumulus", "Stratus", "Cirrus", "Nimbus"],
+        "correctAnswer": "Cirrus",
+        "explanation": "Cirrus clouds are thin, feathery clouds found very high up!"
+      },
+      {
+        "id": "weather-13",
+        "question": "What do we call the amount of moisture in the air?",
+        "image": "💨",
+        "options": ["Temperature", "Humidity", "Pressure", "Wind speed"],
+        "correctAnswer": "Humidity",
+        "explanation": "Humidity measures how much water vapor is in the air!"
+      },
+      {
+        "id": "weather-14",
+        "question": "What causes wind to blow?",
+        "image": "🌬️",
+        "options": ["Trees waving", "Air pressure differences", "Ocean waves", "Earth spinning"],
+        "correctAnswer": "Air pressure differences",
+        "explanation": "Wind is caused by air moving from high to low pressure areas!"
+      },
+      {
+        "id": "weather-15",
+        "question": "What weather pattern brings storms with strong rotating winds?",
+        "image": "🌪️",
+        "options": ["Hurricane", "Tornado", "Thunderstorm", "Blizzard"],
+        "correctAnswer": "Tornado",
+        "explanation": "Tornadoes are powerful spinning columns of air!"
+      }
+    ]
+  }
+}

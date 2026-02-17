@@ -1,0 +1,130 @@
+{
+  "countingCarnival": {
+    "easy": [
+      {
+        "id": "count-1",
+        "question": "How many balloons do you see?",
+        "image": "🎈  🎈  🎈",
+        "options": ["2", "3", "4", "5"],
+        "correctAnswer": "3",
+        "explanation": "Count them together: 1, 2, 3! There are 3 balloons!"
+      },
+      {
+        "id": "count-2",
+        "question": "Count the ice cream cones!",
+        "image": "🍦  🍦  🍦  🍦  🍦",
+        "options": ["3", "4", "5", "6"],
+        "correctAnswer": "5",
+        "explanation": "Let's count: 1, 2, 3, 4, 5! Yummy ice cream!"
+      },
+      {
+        "id": "count-3",
+        "question": "How many stars are shining?",
+        "image": "⭐  ⭐",
+        "options": ["1", "2", "3", "4"],
+        "correctAnswer": "2",
+        "explanation": "Count the stars: 1, 2! Two bright stars!"
+      },
+      {
+        "id": "count-4",
+        "question": "Count the teddy bears!",
+        "image": "🧸  🧸  🧸  🧸",
+        "options": ["2", "3", "4", "5"],
+        "correctAnswer": "4",
+        "explanation": "Let's count the bears: 1, 2, 3, 4!"
+      },
+      {
+        "id": "count-5",
+        "question": "How many hearts do you see?",
+        "image": "❤️",
+        "options": ["0", "1", "2", "3"],
+        "correctAnswer": "1",
+        "explanation": "There's just 1 heart!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "count-6",
+        "question": "How many apples are in the basket?",
+        "image": "🍎  🍎  🍎  🍎  🍎  🍎  🍎",
+        "options": ["5", "6", "7", "8"],
+        "correctAnswer": "7",
+        "explanation": "Count carefully: 1, 2, 3, 4, 5, 6, 7 apples!"
+      },
+      {
+        "id": "count-7",
+        "question": "Count all the flowers!",
+        "image": "🌸  🌸  🌸\n🌸  🌸  🌸\n🌸  🌸  🌸",
+        "options": ["7", "8", "9", "10"],
+        "correctAnswer": "9",
+        "explanation": "Beautiful! There are 9 flowers!"
+      },
+      {
+        "id": "count-8",
+        "question": "How many cookies on the plate?",
+        "image": "🍪  🍪  🍪\n🍪  🍪  🍪",
+        "options": ["4", "5", "6", "7"],
+        "correctAnswer": "6",
+        "explanation": "Delicious! Count them: 6 cookies!"
+      },
+      {
+        "id": "count-9",
+        "question": "Count the butterflies!",
+        "image": "🦋  🦋  🦋  🦋\n🦋  🦋  🦋  🦋",
+        "options": ["6", "7", "8", "9"],
+        "correctAnswer": "8",
+        "explanation": "So pretty! There are 8 butterflies!"
+      },
+      {
+        "id": "count-10",
+        "question": "How many cars are parked?",
+        "image": "🚗  🚗  🚗  🚗  🚗\n🚗  🚗  🚗  🚗  🚗",
+        "options": ["8", "9", "10", "11"],
+        "correctAnswer": "10",
+        "explanation": "Great counting! 10 cars in the parking lot!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "count-11",
+        "question": "How many fish are swimming?",
+        "image": "🐟  🐟  🐟  🐟\n🐟  🐟  🐟  🐟\n🐟  🐟  🐟  🐟",
+        "options": ["10", "11", "12", "13"],
+        "correctAnswer": "12",
+        "explanation": "Excellent! You counted 12 fish!"
+      },
+      {
+        "id": "count-12",
+        "question": "Count all the presents!",
+        "image": "🎁  🎁  🎁  🎁  🎁\n🎁  🎁  🎁  🎁  🎁\n🎁  🎁  🎁  🎁  🎁",
+        "options": ["13", "14", "15", "16"],
+        "correctAnswer": "15",
+        "explanation": "Wow! 15 presents! That's a lot of gifts!"
+      },
+      {
+        "id": "count-13",
+        "question": "How many books are on the shelf?",
+        "image": "📚  📚  📚  📚  📚\n📚  📚  📚  📚  📚\n📚  📚  📚",
+        "options": ["11", "12", "13", "14"],
+        "correctAnswer": "13",
+        "explanation": "Amazing! You counted 13 books!"
+      },
+      {
+        "id": "count-14",
+        "question": "Count the birthday candles!",
+        "image": "🕯️  🕯️  🕯️  🕯️  🕯️  🕯️\n🕯️  🕯️  🕯️  🕯️  🕯️  🕯️\n🕯️  🕯️  🕯️  🕯️  🕯️  🕯️",
+        "options": ["16", "17", "18", "19"],
+        "correctAnswer": "18",
+        "explanation": "Perfect! 18 candles on the cake!"
+      },
+      {
+        "id": "count-15",
+        "question": "How many musical notes?",
+        "image": "🎵  🎵  🎵  🎵  🎵\n🎵  🎵  🎵  🎵  🎵\n🎵  🎵  🎵  🎵  🎵\n🎵  🎵  🎵  🎵  🎵",
+        "options": ["18", "19", "20", "21"],
+        "correctAnswer": "20",
+        "explanation": "Fantastic! You counted all 20 notes!"
+      }
+    ]
+  }
+}

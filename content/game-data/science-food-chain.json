@@ -1,0 +1,133 @@
+{
+  "foodChainGame": {
+    "easy": {
+      "instructions": "Drag each animal to its correct position in the food chain. Producers go on the left, then herbivores, then carnivores!",
+      "items": [
+        { "id": "grass", "content": "Grass", "image": "🌾", "correctZone": "producers", "category": "producer" },
+        { "id": "flower", "content": "Flower", "image": "🌻", "correctZone": "producers", "category": "producer" },
+        { "id": "tree", "content": "Tree", "image": "🌳", "correctZone": "producers", "category": "producer" },
+        { "id": "rabbit", "content": "Rabbit", "image": "🐰", "correctZone": "herbivores", "category": "herbivore" },
+        { "id": "deer", "content": "Deer", "image": "🦌", "correctZone": "herbivores", "category": "herbivore" },
+        { "id": "cow", "content": "Cow", "image": "🐄", "correctZone": "herbivores", "category": "herbivore" },
+        { "id": "lion", "content": "Lion", "image": "🦁", "correctZone": "carnivores", "category": "carnivore" },
+        { "id": "wolf", "content": "Wolf", "image": "🐺", "correctZone": "carnivores", "category": "carnivore" },
+        { "id": "eagle", "content": "Eagle", "image": "🦅", "correctZone": "carnivores", "category": "carnivore" }
+      ],
+      "zones": [
+        {
+          "id": "producers",
+          "label": "🌱 Producers (Plants)",
+          "acceptsCategories": ["producer"],
+          "maxItems": 3
+        },
+        {
+          "id": "herbivores",
+          "label": "🌿 Primary Consumers (Herbivores)",
+          "acceptsCategories": ["herbivore"],
+          "maxItems": 3
+        },
+        {
+          "id": "carnivores",
+          "label": "🍖 Secondary Consumers (Carnivores)",
+          "acceptsCategories": ["carnivore"],
+          "maxItems": 3
+        }
+      ]
+    },
+    "medium": {
+      "instructions": "Build a complete ocean food chain! Start with plants and algae at the bottom, then small fish, and finally large predators.",
+      "items": [
+        { "id": "algae", "content": "Algae", "image": "🌿", "correctZone": "producers", "category": "producer" },
+        { "id": "seaweed", "content": "Seaweed", "image": "🌊", "correctZone": "producers", "category": "producer" },
+        { "id": "plankton", "content": "Plankton", "image": "🦠", "correctZone": "producers", "category": "producer" },
+        { "id": "shrimp", "content": "Shrimp", "image": "🦐", "correctZone": "primary", "category": "primary" },
+        { "id": "small-fish", "content": "Small Fish", "image": "🐠", "correctZone": "primary", "category": "primary" },
+        { "id": "crab", "content": "Crab", "image": "🦀", "correctZone": "primary", "category": "primary" },
+        { "id": "tuna", "content": "Tuna", "image": "🐟", "correctZone": "secondary", "category": "secondary" },
+        { "id": "octopus", "content": "Octopus", "image": "🐙", "correctZone": "secondary", "category": "secondary" },
+        { "id": "seal", "content": "Seal", "image": "🦭", "correctZone": "secondary", "category": "secondary" },
+        { "id": "shark", "content": "Shark", "image": "🦈", "correctZone": "apex", "category": "apex" },
+        { "id": "orca", "content": "Orca", "image": "🐋", "correctZone": "apex", "category": "apex" },
+        { "id": "polar-bear", "content": "Polar Bear", "image": "🐻‍❄️", "correctZone": "apex", "category": "apex" }
+      ],
+      "zones": [
+        {
+          "id": "producers",
+          "label": "🌱 Producers",
+          "acceptsCategories": ["producer"],
+          "maxItems": 3
+        },
+        {
+          "id": "primary",
+          "label": "🐟 Primary Consumers",
+          "acceptsCategories": ["primary"],
+          "maxItems": 3
+        },
+        {
+          "id": "secondary",
+          "label": "🦈 Secondary Consumers",
+          "acceptsCategories": ["secondary"],
+          "maxItems": 3
+        },
+        {
+          "id": "apex",
+          "label": "👑 Apex Predators",
+          "acceptsCategories": ["apex"],
+          "maxItems": 3
+        }
+      ]
+    },
+    "hard": {
+      "instructions": "Create a complex rainforest ecosystem! Include decomposers and omnivores in the right categories.",
+      "items": [
+        { "id": "fern", "content": "Fern", "image": "🌿", "correctZone": "producers", "category": "producer" },
+        { "id": "fruit-tree", "content": "Fruit Tree", "image": "🌴", "correctZone": "producers", "category": "producer" },
+        { "id": "moss", "content": "Moss", "image": "🌱", "correctZone": "producers", "category": "producer" },
+        { "id": "butterfly", "content": "Butterfly", "image": "🦋", "correctZone": "herbivores", "category": "herbivore" },
+        { "id": "sloth", "content": "Sloth", "image": "🦥", "correctZone": "herbivores", "category": "herbivore" },
+        { "id": "parrot", "content": "Parrot", "image": "🦜", "correctZone": "herbivores", "category": "herbivore" },
+        { "id": "monkey", "content": "Monkey", "image": "🐵", "correctZone": "omnivores", "category": "omnivore" },
+        { "id": "toucan", "content": "Toucan", "image": "🦤", "correctZone": "omnivores", "category": "omnivore" },
+        { "id": "ant", "content": "Ant", "image": "🐜", "correctZone": "omnivores", "category": "omnivore" },
+        { "id": "snake", "content": "Snake", "image": "🐍", "correctZone": "carnivores", "category": "carnivore" },
+        { "id": "jaguar", "content": "Jaguar", "image": "🐆", "correctZone": "carnivores", "category": "carnivore" },
+        { "id": "crocodile", "content": "Crocodile", "image": "🐊", "correctZone": "carnivores", "category": "carnivore" },
+        { "id": "mushroom", "content": "Mushroom", "image": "🍄", "correctZone": "decomposers", "category": "decomposer" },
+        { "id": "bacteria", "content": "Bacteria", "image": "🦠", "correctZone": "decomposers", "category": "decomposer" },
+        { "id": "worm", "content": "Worm", "image": "🪱", "correctZone": "decomposers", "category": "decomposer" }
+      ],
+      "zones": [
+        {
+          "id": "producers",
+          "label": "🌱 Producers",
+          "acceptsCategories": ["producer"],
+          "maxItems": 3
+        },
+        {
+          "id": "herbivores",
+          "label": "🌿 Herbivores",
+          "acceptsCategories": ["herbivore"],
+          "maxItems": 3
+        },
+        {
+          "id": "omnivores",
+          "label": "🍽️ Omnivores",
+          "acceptsCategories": ["omnivore"],
+          "maxItems": 3
+        },
+        {
+          "id": "carnivores",
+          "label": "🥩 Carnivores",
+          "acceptsCategories": ["carnivore"],
+          "maxItems": 3
+        },
+        {
+          "id": "decomposers",
+          "label": "♻️ Decomposers",
+          "acceptsCategories": ["decomposer"],
+          "maxItems": 3
+        }
+      ]
+    }
+  }
+}

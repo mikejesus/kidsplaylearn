@@ -1,0 +1,40 @@
+{
+  "landmarksMatch": {
+    "easy": {
+      "pairs": [
+        {"id": "eiffel", "word": "Eiffel Tower", "image": "🗼"},
+        {"id": "liberty", "word": "Statue of Liberty", "image": "🗽"},
+        {"id": "pyramid", "word": "Egyptian Pyramids", "image": "🏜️"},
+        {"id": "bigben", "word": "Big Ben", "image": "🕰️"},
+        {"id": "taj", "word": "Taj Mahal", "image": "🕌"},
+        {"id": "colosseum", "word": "Colosseum", "image": "🏛️"}
+      ]
+    },
+    "medium": {
+      "pairs": [
+        {"id": "wall", "word": "Great Wall of China", "image": "🏯"},
+        {"id": "opera", "word": "Sydney Opera House", "image": "🎭"},
+        {"id": "christ", "word": "Christ the Redeemer", "image": "⛪"},
+        {"id": "petra", "word": "Petra", "image": "🏜️"},
+        {"id": "machu", "word": "Machu Picchu", "image": "⛰️"},
+        {"id": "tower", "word": "Leaning Tower of Pisa", "image": "🗼"},
+        {"id": "stonehenge", "word": "Stonehenge", "image": "🗿"},
+        {"id": "kremlin", "word": "Kremlin", "image": "🏰"}
+      ]
+    },
+    "hard": {
+      "pairs": [
+        {"id": "angkor", "word": "Angkor Wat", "image": "🏛️"},
+        {"id": "forbidden", "word": "Forbidden City", "image": "🏯"},
+        {"id": "acropolis", "word": "Acropolis", "image": "🏛️"},
+        {"id": "alhambra", "word": "Alhambra", "image": "🕌"},
+        {"id": "neuschwanstein", "word": "Neuschwanstein Castle", "image": "🏰"},
+        {"id": "hagia", "word": "Hagia Sophia", "image": "🕌"},
+        {"id": "borobudur", "word": "Borobudur", "image": "⛩️"},
+        {"id": "versailles", "word": "Palace of Versailles", "image": "🏰"},
+        {"id": "chichen", "word": "Chichen Itza", "image": "🗿"},
+        {"id": "mont", "word": "Mont Saint-Michel", "image": "🏰"}
+      ]
+    }
+  }
+}

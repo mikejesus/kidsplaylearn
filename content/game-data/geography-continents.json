@@ -1,0 +1,130 @@
+{
+  "continentsOceans": {
+    "easy": [
+      {
+        "id": "geo-1",
+        "question": "How many continents are there on Earth?",
+        "image": "🌎",
+        "options": ["5", "6", "7", "8"],
+        "correctAnswer": "7",
+        "explanation": "There are 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America, and South America!"
+      },
+      {
+        "id": "geo-2",
+        "question": "Which is the largest continent?",
+        "image": "🗺️",
+        "options": ["Africa", "Asia", "Europe", "North America"],
+        "correctAnswer": "Asia",
+        "explanation": "Asia is the largest continent in both size and population!"
+      },
+      {
+        "id": "geo-3",
+        "question": "Which ocean is the largest?",
+        "image": "🌊",
+        "options": ["Atlantic", "Pacific", "Indian", "Arctic"],
+        "correctAnswer": "Pacific",
+        "explanation": "The Pacific Ocean is the largest ocean on Earth!"
+      },
+      {
+        "id": "geo-4",
+        "question": "Which continent is also a country?",
+        "image": "🦘",
+        "options": ["Europe", "Australia", "Antarctica", "Africa"],
+        "correctAnswer": "Australia",
+        "explanation": "Australia is both a continent and a country!"
+      },
+      {
+        "id": "geo-5",
+        "question": "Which is the coldest continent?",
+        "image": "🐧",
+        "options": ["Europe", "Australia", "Antarctica", "Asia"],
+        "correctAnswer": "Antarctica",
+        "explanation": "Antarctica is the coldest continent, covered in ice!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "geo-6",
+        "question": "Which continent has the most countries?",
+        "image": "🌍",
+        "options": ["Asia", "Africa", "Europe", "South America"],
+        "correctAnswer": "Africa",
+        "explanation": "Africa has 54 countries, the most of any continent!"
+      },
+      {
+        "id": "geo-7",
+        "question": "The Amazon Rainforest is mostly in which continent?",
+        "image": "🌳",
+        "options": ["Africa", "Asia", "South America", "Australia"],
+        "correctAnswer": "South America",
+        "explanation": "The Amazon Rainforest is in South America, mainly in Brazil!"
+      },
+      {
+        "id": "geo-8",
+        "question": "Which ocean is between Africa and Australia?",
+        "image": "🌊",
+        "options": ["Atlantic", "Pacific", "Indian", "Arctic"],
+        "correctAnswer": "Indian",
+        "explanation": "The Indian Ocean lies between Africa and Australia!"
+      },
+      {
+        "id": "geo-9",
+        "question": "Mount Everest is on which continent?",
+        "image": "🏔️",
+        "options": ["Africa", "Asia", "Europe", "South America"],
+        "correctAnswer": "Asia",
+        "explanation": "Mount Everest, the world's tallest mountain, is in Asia!"
+      },
+      {
+        "id": "geo-10",
+        "question": "Which continent has no permanent human residents?",
+        "image": "❄️",
+        "options": ["Australia", "Antarctica", "Arctic", "Greenland"],
+        "correctAnswer": "Antarctica",
+        "explanation": "Antarctica has no permanent residents, only research scientists!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "geo-11",
+        "question": "What percentage of Earth's surface is covered by oceans?",
+        "image": "🌊",
+        "options": ["50%", "60%", "71%", "80%"],
+        "correctAnswer": "71%",
+        "explanation": "About 71% of Earth's surface is covered by oceans!"
+      },
+      {
+        "id": "geo-12",
+        "question": "The Sahara Desert is on which continent?",
+        "image": "🏜️",
+        "options": ["Asia", "Africa", "Australia", "North America"],
+        "correctAnswer": "Africa",
+        "explanation": "The Sahara Desert is in Northern Africa!"
+      },
+      {
+        "id": "geo-13",
+        "question": "Which two continents are connected by land?",
+        "image": "🌏",
+        "options": ["Africa & Asia", "Europe & Asia", "North & South America", "Asia & Australia"],
+        "correctAnswer": "Europe & Asia",
+        "explanation": "Europe and Asia are connected, sometimes called Eurasia!"
+      },
+      {
+        "id": "geo-14",
+        "question": "The Great Barrier Reef is in which ocean?",
+        "image": "🪸",
+        "options": ["Atlantic", "Pacific", "Indian", "Arctic"],
+        "correctAnswer": "Pacific",
+        "explanation": "The Great Barrier Reef is in the Pacific Ocean off Australia!"
+      },
+      {
+        "id": "geo-15",
+        "question": "Which ocean is the smallest?",
+        "image": "🧊",
+        "options": ["Atlantic", "Pacific", "Indian", "Arctic"],
+        "correctAnswer": "Arctic",
+        "explanation": "The Arctic Ocean is the smallest and shallowest ocean!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "worldCapitals": {
+    "easy": [
+      {
+        "id": "capital-1",
+        "question": "What is the capital of the United States?",
+        "image": "🇺🇸",
+        "options": ["New York", "Washington D.C.", "Los Angeles", "Chicago"],
+        "correctAnswer": "Washington D.C.",
+        "explanation": "Washington D.C. is the capital of the United States!"
+      },
+      {
+        "id": "capital-2",
+        "question": "What is the capital of France?",
+        "image": "🇫🇷",
+        "options": ["London", "Berlin", "Paris", "Rome"],
+        "correctAnswer": "Paris",
+        "explanation": "Paris is the capital of France! Home to the Eiffel Tower!"
+      },
+      {
+        "id": "capital-3",
+        "question": "What is the capital of Japan?",
+        "image": "🇯🇵",
+        "options": ["Beijing", "Seoul", "Tokyo", "Bangkok"],
+        "correctAnswer": "Tokyo",
+        "explanation": "Tokyo is the capital of Japan!"
+      },
+      {
+        "id": "capital-4",
+        "question": "What is the capital of the United Kingdom?",
+        "image": "🇬🇧",
+        "options": ["London", "Paris", "Dublin", "Edinburgh"],
+        "correctAnswer": "London",
+        "explanation": "London is the capital of the United Kingdom!"
+      },
+      {
+        "id": "capital-5",
+        "question": "What is the capital of Canada?",
+        "image": "🇨🇦",
+        "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"],
+        "correctAnswer": "Ottawa",
+        "explanation": "Ottawa is the capital of Canada!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "capital-6",
+        "question": "What is the capital of Australia?",
+        "image": "🇦🇺",
+        "options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
+        "correctAnswer": "Canberra",
+        "explanation": "Canberra is the capital of Australia, not Sydney!"
+      },
+      {
+        "id": "capital-7",
+        "question": "What is the capital of Brazil?",
+        "image": "🇧🇷",
+        "options": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
+        "correctAnswer": "Brasília",
+        "explanation": "Brasília is the capital of Brazil!"
+      },
+      {
+        "id": "capital-8",
+        "question": "What is the capital of Egypt?",
+        "image": "🇪🇬",
+        "options": ["Alexandria", "Cairo", "Luxor", "Giza"],
+        "correctAnswer": "Cairo",
+        "explanation": "Cairo is the capital of Egypt, near the pyramids!"
+      },
+      {
+        "id": "capital-9",
+        "question": "What is the capital of India?",
+        "image": "🇮🇳",
+        "options": ["Mumbai", "New Delhi", "Bangalore", "Kolkata"],
+        "correctAnswer": "New Delhi",
+        "explanation": "New Delhi is the capital of India!"
+      },
+      {
+        "id": "capital-10",
+        "question": "What is the capital of Italy?",
+        "image": "🇮🇹",
+        "options": ["Milan", "Venice", "Rome", "Florence"],
+        "correctAnswer": "Rome",
+        "explanation": "Rome is the capital of Italy, the Eternal City!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "capital-11",
+        "question": "What is the capital of Kenya?",
+        "image": "🇰🇪",
+        "options": ["Mombasa", "Nairobi", "Kisumu", "Nakuru"],
+        "correctAnswer": "Nairobi",
+        "explanation": "Nairobi is the capital of Kenya in East Africa!"
+      },
+      {
+        "id": "capital-12",
+        "question": "What is the capital of Thailand?",
+        "image": "🇹🇭",
+        "options": ["Phuket", "Bangkok", "Chiang Mai", "Pattaya"],
+        "correctAnswer": "Bangkok",
+        "explanation": "Bangkok is the capital of Thailand!"
+      },
+      {
+        "id": "capital-13",
+        "question": "What is the capital of Argentina?",
+        "image": "🇦🇷",
+        "options": ["Buenos Aires", "Córdoba", "Mendoza", "Rosario"],
+        "correctAnswer": "Buenos Aires",
+        "explanation": "Buenos Aires is the capital of Argentina!"
+      },
+      {
+        "id": "capital-14",
+        "question": "What is the capital of South Korea?",
+        "image": "🇰🇷",
+        "options": ["Busan", "Incheon", "Seoul", "Daegu"],
+        "correctAnswer": "Seoul",
+        "explanation": "Seoul is the capital of South Korea!"
+      },
+      {
+        "id": "capital-15",
+        "question": "What is the capital of Turkey?",
+        "image": "🇹🇷",
+        "options": ["Istanbul", "Ankara", "Izmir", "Antalya"],
+        "correctAnswer": "Ankara",
+        "explanation": "Ankara is the capital of Turkey, not Istanbul!"
+      }
+    ]
+  }
+}

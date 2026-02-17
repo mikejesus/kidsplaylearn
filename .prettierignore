@@ -1,0 +1,14 @@
+# Dependencies
+node_modules
+.next
+.cache
+dist
+build
+
+# Files
+package-lock.json
+*.min.js
+*.min.css
+
+# MDX content (will format separately)
+*.mdx

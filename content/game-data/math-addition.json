@@ -1,0 +1,130 @@
+{
+  "fruitSplashAddition": {
+    "easy": [
+      {
+        "id": "add_1",
+        "question": "🍎 2 apples + 🍎 3 apples = ?",
+        "correctAnswer": "5",
+        "options": ["3", "4", "5", "6"],
+        "hint": "Count all the apples together!",
+        "explanation": "2 + 3 = 5. When we add 2 apples and 3 apples, we get 5 apples!"
+      },
+      {
+        "id": "add_2",
+        "question": "🍌 1 banana + 🍌 2 bananas = ?",
+        "correctAnswer": "3",
+        "options": ["2", "3", "4", "5"],
+        "hint": "Start with 1 and count up 2 more!",
+        "explanation": "1 + 2 = 3. One banana plus two more bananas makes 3 bananas!"
+      },
+      {
+        "id": "add_3",
+        "question": "🍊 4 oranges + 🍊 1 orange = ?",
+        "correctAnswer": "5",
+        "options": ["3", "4", "5", "6"],
+        "hint": "When we add 1 to 4, we get...",
+        "explanation": "4 + 1 = 5. Four oranges plus one more makes 5 oranges!"
+      },
+      {
+        "id": "add_4",
+        "question": "🍓 3 strawberries + 🍓 3 strawberries = ?",
+        "correctAnswer": "6",
+        "options": ["5", "6", "7", "8"],
+        "hint": "Double the number 3!",
+        "explanation": "3 + 3 = 6. When we double 3, we get 6!"
+      },
+      {
+        "id": "add_5",
+        "question": "🍇 2 grapes + 🍇 4 grapes = ?",
+        "correctAnswer": "6",
+        "options": ["5", "6", "7", "8"],
+        "hint": "Start at 2 and count 4 more!",
+        "explanation": "2 + 4 = 6. Two grapes plus four more makes 6 grapes!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "add_6",
+        "question": "🍉 5 watermelons + 🍉 7 watermelons = ?",
+        "correctAnswer": "12",
+        "options": ["10", "11", "12", "13"],
+        "hint": "5 + 7 is the same as 10 + 2",
+        "explanation": "5 + 7 = 12. We can think of it as 5 + 5 = 10, then add 2 more!"
+      },
+      {
+        "id": "add_7",
+        "question": "🍑 8 peaches + 🍑 6 peaches = ?",
+        "correctAnswer": "14",
+        "options": ["12", "13", "14", "15"],
+        "hint": "8 + 6 is the same as 8 + 2 + 4",
+        "explanation": "8 + 6 = 14. We can make it easier: 8 + 2 = 10, then 10 + 4 = 14!"
+      },
+      {
+        "id": "add_8",
+        "question": "🍒 9 cherries + 🍒 4 cherries = ?",
+        "correctAnswer": "13",
+        "options": ["11", "12", "13", "14"],
+        "hint": "9 is almost 10, so think 10 + 4 - 1",
+        "explanation": "9 + 4 = 13. We can think: 10 + 4 = 14, then subtract 1!"
+      },
+      {
+        "id": "add_9",
+        "question": "🥝 7 kiwis + 🥝 8 kiwis = ?",
+        "correctAnswer": "15",
+        "options": ["14", "15", "16", "17"],
+        "hint": "7 + 8 is the same as 7 + 7 + 1",
+        "explanation": "7 + 8 = 15. Double 7 is 14, then add 1 more!"
+      },
+      {
+        "id": "add_10",
+        "question": "🍍 6 pineapples + 🍍 9 pineapples = ?",
+        "correctAnswer": "15",
+        "options": ["13", "14", "15", "16"],
+        "hint": "6 + 9 is the same as 6 + 10 - 1",
+        "explanation": "6 + 9 = 15. We can think: 6 + 10 = 16, then subtract 1!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "add_11",
+        "question": "🍎 15 apples + 🍎 12 apples = ?",
+        "correctAnswer": "27",
+        "options": ["25", "26", "27", "28"],
+        "hint": "Add the tens first: 10 + 10 = 20",
+        "explanation": "15 + 12 = 27. We can break it down: 10 + 10 = 20, and 5 + 2 = 7, so 20 + 7 = 27!"
+      },
+      {
+        "id": "add_12",
+        "question": "🍊 18 oranges + 🍊 14 oranges = ?",
+        "correctAnswer": "32",
+        "options": ["30", "31", "32", "33"],
+        "hint": "18 + 14 = 18 + 10 + 4",
+        "explanation": "18 + 14 = 32. We can think: 18 + 10 = 28, then 28 + 4 = 32!"
+      },
+      {
+        "id": "add_13",
+        "question": "🍇 23 grapes + 🍇 19 grapes = ?",
+        "correctAnswer": "42",
+        "options": ["40", "41", "42", "43"],
+        "hint": "19 is almost 20, so think 23 + 20 - 1",
+        "explanation": "23 + 19 = 42. We can think: 23 + 20 = 43, then subtract 1!"
+      },
+      {
+        "id": "add_14",
+        "question": "🍓 25 strawberries + 🍓 17 strawberries = ?",
+        "correctAnswer": "42",
+        "options": ["40", "41", "42", "43"],
+        "hint": "25 + 17 = 25 + 15 + 2",
+        "explanation": "25 + 17 = 42. We can think: 25 + 15 = 40, then 40 + 2 = 42!"
+      },
+      {
+        "id": "add_15",
+        "question": "🍉 28 watermelons + 🍉 16 watermelons = ?",
+        "correctAnswer": "44",
+        "options": ["42", "43", "44", "45"],
+        "hint": "Round 28 to 30, then adjust",
+        "explanation": "28 + 16 = 44. We can think: 30 + 16 = 46, then subtract 2!"
+      }
+    ]
+  }
+}

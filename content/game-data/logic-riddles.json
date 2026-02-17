@@ -1,0 +1,130 @@
+{
+  "logicRiddles": {
+    "easy": [
+      {
+        "id": "riddle-1",
+        "question": "What has hands but cannot clap?",
+        "image": "🕐",
+        "options": ["Person", "Clock", "Robot", "Statue"],
+        "correctAnswer": "Clock",
+        "explanation": "A clock has hands that point to the time!"
+      },
+      {
+        "id": "riddle-2",
+        "question": "What has a face and two hands but no arms?",
+        "image": "⏰",
+        "options": ["Clock", "Person", "Doll", "Mirror"],
+        "correctAnswer": "Clock",
+        "explanation": "A clock has a face and two hands (hour and minute)!"
+      },
+      {
+        "id": "riddle-3",
+        "question": "What gets wet while drying?",
+        "image": "🧴",
+        "options": ["Sponge", "Towel", "Hair dryer", "Sun"],
+        "correctAnswer": "Towel",
+        "explanation": "A towel gets wet when it dries you off!"
+      },
+      {
+        "id": "riddle-4",
+        "question": "What has many keys but can't open a door?",
+        "image": "🎹",
+        "options": ["Lock", "Piano", "Keychain", "Computer"],
+        "correctAnswer": "Piano",
+        "explanation": "A piano has many keys (black and white) but they make music!"
+      },
+      {
+        "id": "riddle-5",
+        "question": "What goes up but never comes down?",
+        "image": "🎂",
+        "options": ["Balloon", "Your age", "Airplane", "Kite"],
+        "correctAnswer": "Your age",
+        "explanation": "Your age always goes up and never comes down!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "riddle-6",
+        "question": "I'm tall when I'm young and short when I'm old. What am I?",
+        "image": "🕯️",
+        "options": ["Tree", "Candle", "Person", "Building"],
+        "correctAnswer": "Candle",
+        "explanation": "A candle is tall when new, and gets shorter as it burns!"
+      },
+      {
+        "id": "riddle-7",
+        "question": "What has a bottom at the top?",
+        "image": "🦵",
+        "options": ["Mountain", "Your leg", "Bottle", "Tree"],
+        "correctAnswer": "Your leg",
+        "explanation": "Your leg has a bottom (foot) at the top when you do a handstand!"
+      },
+      {
+        "id": "riddle-8",
+        "question": "What can travel around the world while staying in a corner?",
+        "image": "📮",
+        "options": ["Bird", "Stamp", "Airplane", "Internet"],
+        "correctAnswer": "Stamp",
+        "explanation": "A stamp stays in the corner of an envelope and travels worldwide!"
+      },
+      {
+        "id": "riddle-9",
+        "question": "What has cities but no houses, forests but no trees, and rivers but no water?",
+        "image": "🗺️",
+        "options": ["Picture", "Map", "Book", "Dream"],
+        "correctAnswer": "Map",
+        "explanation": "A map shows cities, forests, and rivers but they're just drawings!"
+      },
+      {
+        "id": "riddle-10",
+        "question": "The more you take, the more you leave behind. What am I?",
+        "image": "👣",
+        "options": ["Money", "Footsteps", "Food", "Time"],
+        "correctAnswer": "Footsteps",
+        "explanation": "The more steps you take, the more footprints you leave!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "riddle-11",
+        "question": "I have branches but no fruit, trunk, or leaves. What am I?",
+        "image": "🏦",
+        "options": ["Tree", "Bank", "River", "Family"],
+        "correctAnswer": "Bank",
+        "explanation": "A bank has branches (offices) but it's not a tree!"
+      },
+      {
+        "id": "riddle-12",
+        "question": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+        "image": "Ⓜ️",
+        "options": ["The letter M", "Time", "Breath", "Blink"],
+        "correctAnswer": "The letter M",
+        "explanation": "The letter 'M' appears once in 'minute', twice in 'moment', and not at all in 'thousand years'!"
+      },
+      {
+        "id": "riddle-13",
+        "question": "I am not alive, but I grow. I don't have lungs, but I need air. What am I?",
+        "image": "🔥",
+        "options": ["Plant", "Fire", "Cloud", "Balloon"],
+        "correctAnswer": "Fire",
+        "explanation": "Fire grows and spreads, and needs oxygen (air) to burn!"
+      },
+      {
+        "id": "riddle-14",
+        "question": "What can you catch but never throw?",
+        "image": "🤧",
+        "options": ["Ball", "Cold", "Fish", "Frisbee"],
+        "correctAnswer": "Cold",
+        "explanation": "You can catch a cold (get sick) but you can't throw it!"
+      },
+      {
+        "id": "riddle-15",
+        "question": "I have no life, but I can die. What am I?",
+        "image": "🔋",
+        "options": ["Robot", "Battery", "Computer", "Rock"],
+        "correctAnswer": "Battery",
+        "explanation": "A battery isn't alive, but we say it 'dies' when it runs out of power!"
+      }
+    ]
+  }
+}

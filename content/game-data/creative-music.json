@@ -1,0 +1,136 @@
+{
+  "musicNotesMemory": {
+    "easy": {
+      "pairs": [
+        {
+          "id": "note-c",
+          "word": "C Note",
+          "image": "🎵"
+        },
+        {
+          "id": "note-d",
+          "word": "D Note",
+          "image": "🎶"
+        },
+        {
+          "id": "note-e",
+          "word": "E Note",
+          "image": "♩"
+        },
+        {
+          "id": "note-f",
+          "word": "F Note",
+          "image": "♪"
+        },
+        {
+          "id": "note-g",
+          "word": "G Note",
+          "image": "♫"
+        },
+        {
+          "id": "note-a",
+          "word": "A Note",
+          "image": "♬"
+        }
+      ]
+    },
+    "medium": {
+      "pairs": [
+        {
+          "id": "piano",
+          "word": "Piano",
+          "image": "🎹"
+        },
+        {
+          "id": "guitar",
+          "word": "Guitar",
+          "image": "🎸"
+        },
+        {
+          "id": "drums",
+          "word": "Drums",
+          "image": "🥁"
+        },
+        {
+          "id": "trumpet",
+          "word": "Trumpet",
+          "image": "🎺"
+        },
+        {
+          "id": "violin",
+          "word": "Violin",
+          "image": "🎻"
+        },
+        {
+          "id": "saxophone",
+          "word": "Saxophone",
+          "image": "🎷"
+        },
+        {
+          "id": "flute",
+          "word": "Flute",
+          "image": "🪈"
+        },
+        {
+          "id": "microphone",
+          "word": "Microphone",
+          "image": "🎤"
+        }
+      ]
+    },
+    "hard": {
+      "pairs": [
+        {
+          "id": "quarter",
+          "word": "Quarter Note",
+          "image": "♩"
+        },
+        {
+          "id": "eighth",
+          "word": "Eighth Note",
+          "image": "♪"
+        },
+        {
+          "id": "half",
+          "word": "Half Note",
+          "image": "𝅗𝅥"
+        },
+        {
+          "id": "whole",
+          "word": "Whole Note",
+          "image": "𝅝"
+        },
+        {
+          "id": "treble",
+          "word": "Treble Clef",
+          "image": "🎼"
+        },
+        {
+          "id": "bass",
+          "word": "Bass Clef",
+          "image": "🎵"
+        },
+        {
+          "id": "sharp",
+          "word": "Sharp",
+          "image": "♯"
+        },
+        {
+          "id": "flat",
+          "word": "Flat",
+          "image": "♭"
+        },
+        {
+          "id": "rest",
+          "word": "Rest",
+          "image": "𝄽"
+        },
+        {
+          "id": "natural",
+          "word": "Natural",
+          "image": "♮"
+        }
+      ]
+    }
+  }
+}

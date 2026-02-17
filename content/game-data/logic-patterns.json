@@ -1,0 +1,130 @@
+{
+  "patternPuzzles": {
+    "easy": [
+      {
+        "id": "pattern-1",
+        "question": "What comes next? 🔴 🔵 🔴 🔵 🔴 ?",
+        "image": "🔴🔵🔴🔵🔴",
+        "options": ["🔴 Red", "🔵 Blue", "🟡 Yellow", "🟢 Green"],
+        "correctAnswer": "🔵 Blue",
+        "explanation": "The pattern alternates red-blue-red-blue, so blue comes next!"
+      },
+      {
+        "id": "pattern-2",
+        "question": "What comes next? ⭐ ⭐ 🌙 ⭐ ⭐ 🌙 ⭐ ⭐ ?",
+        "image": "⭐⭐🌙⭐⭐🌙",
+        "options": ["⭐ Star", "🌙 Moon", "☀️ Sun", "🌟 Sparkle"],
+        "correctAnswer": "🌙 Moon",
+        "explanation": "The pattern is star-star-moon, repeating!"
+      },
+      {
+        "id": "pattern-3",
+        "question": "What comes next? 1, 2, 3, 4, 5, ?",
+        "image": "1️⃣2️⃣3️⃣4️⃣5️⃣",
+        "options": ["6", "5", "1", "10"],
+        "correctAnswer": "6",
+        "explanation": "The numbers count up: 1, 2, 3, 4, 5, 6!"
+      },
+      {
+        "id": "pattern-4",
+        "question": "What comes next? Big, Small, Big, Small, Big, ?",
+        "image": "📏",
+        "options": ["Big", "Small", "Medium", "Tiny"],
+        "correctAnswer": "Small",
+        "explanation": "The pattern alternates big and small!"
+      },
+      {
+        "id": "pattern-5",
+        "question": "What comes next? 🍎 🍌 🍊 🍎 🍌 🍊 🍎 ?",
+        "image": "🍎🍌🍊",
+        "options": ["🍎 Apple", "🍌 Banana", "🍊 Orange", "🍇 Grape"],
+        "correctAnswer": "🍌 Banana",
+        "explanation": "The pattern is apple-banana-orange, repeating!"
+      }
+    ],
+    "medium": [
+      {
+        "id": "pattern-6",
+        "question": "What comes next? 2, 4, 6, 8, 10, ?",
+        "image": "2️⃣4️⃣6️⃣8️⃣🔟",
+        "options": ["11", "12", "14", "20"],
+        "correctAnswer": "12",
+        "explanation": "Even numbers: add 2 each time!"
+      },
+      {
+        "id": "pattern-7",
+        "question": "What comes next? 🔺 🔺 🔵 🔺 🔺 🔵 🔺 🔺 ?",
+        "image": "🔺🔺🔵",
+        "options": ["🔺 Triangle", "🔵 Circle", "⬜ Square", "⭐ Star"],
+        "correctAnswer": "🔵 Circle",
+        "explanation": "The pattern is triangle-triangle-circle!"
+      },
+      {
+        "id": "pattern-8",
+        "question": "What comes next? A, B, C, D, E, ?",
+        "image": "🔤",
+        "options": ["F", "A", "Z", "E"],
+        "correctAnswer": "F",
+        "explanation": "The alphabet in order: A, B, C, D, E, F!"
+      },
+      {
+        "id": "pattern-9",
+        "question": "What comes next? 10, 20, 30, 40, ?",
+        "image": "🔢",
+        "options": ["41", "50", "45", "60"],
+        "correctAnswer": "50",
+        "explanation": "Count by tens: 10, 20, 30, 40, 50!"
+      },
+      {
+        "id": "pattern-10",
+        "question": "What comes next? Monday, Tuesday, Wednesday, ?",
+        "image": "📅",
+        "options": ["Thursday", "Friday", "Monday", "Sunday"],
+        "correctAnswer": "Thursday",
+        "explanation": "Days of the week in order!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "pattern-11",
+        "question": "What comes next? 1, 1, 2, 3, 5, 8, ?",
+        "image": "🔢",
+        "options": ["9", "10", "13", "16"],
+        "correctAnswer": "13",
+        "explanation": "Fibonacci sequence: each number is the sum of the previous two (3+5=8, 5+8=13)!"
+      },
+      {
+        "id": "pattern-12",
+        "question": "What comes next? 100, 50, 25, 12.5, ?",
+        "image": "➗",
+        "options": ["6.25", "10", "5", "0"],
+        "correctAnswer": "6.25",
+        "explanation": "Each number is divided by 2!"
+      },
+      {
+        "id": "pattern-13",
+        "question": "What comes next? 1, 4, 9, 16, 25, ?",
+        "image": "²",
+        "options": ["30", "36", "35", "49"],
+        "correctAnswer": "36",
+        "explanation": "Perfect squares: 1², 2², 3², 4², 5², 6²=36!"
+      },
+      {
+        "id": "pattern-14",
+        "question": "What comes next? Z, Y, X, W, V, ?",
+        "image": "🔤",
+        "options": ["U", "T", "A", "V"],
+        "correctAnswer": "U",
+        "explanation": "The alphabet backwards: Z, Y, X, W, V, U!"
+      },
+      {
+        "id": "pattern-15",
+        "question": "What comes next? 3, 6, 12, 24, 48, ?",
+        "image": "✖️",
+        "options": ["72", "96", "60", "84"],
+        "correctAnswer": "96",
+        "explanation": "Each number is multiplied by 2!"
+      }
+    ]
+  }
+}
